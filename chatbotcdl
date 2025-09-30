@@ -1,0 +1,15 @@
+yavapai-cdl-chatbot/
+├── backend/
+│ ├── app.py
+│ ├── ingest.py
+│ ├── requirements.txt
+│ ├── Dockerfile
+│ ├── start.sh
+│ └── .env.example
+├── frontend/
+│ ├── chat.html
+│ ├── Dockerfile
+│ └── nginx.conf
+├── docker-compose.yml
+├── README.md
+└── LICENSE
